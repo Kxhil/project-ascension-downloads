@@ -1,6 +1,6 @@
 # Project Ascension: downloads
 
-Project Ascension is an action RPG: climb through five worlds, fight bosses and build your class.
+Project Ascension is an action RPG: climb through six worlds, fight bosses and build your class.
 This page holds only the game itself. Get the newest version from **[Releases](../../releases/latest)**.
 
 ## Install on Windows
