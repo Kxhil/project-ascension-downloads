@@ -5,16 +5,18 @@ This page holds only the game itself. Get the newest version from **[Releases](.
 
 ## Install on Windows
 
-1. Open the [latest release](../../releases/latest) and download **both** numbered files (`.7z.001` and `.7z.002`) into the same folder.
-2. Open the `.7z.001` file with [7-Zip](https://www.7-zip.org/) and extract it. The `.002` part is read automatically.
+1. Open the [latest release](../../releases/latest) and download the `.zip` file.
+2. Right-click it and choose **Extract All**.
 3. Open the `ProjectAscension` folder and run `ProjectAscension.exe`.
 
 Keep `ProjectAscension.exe` and `ProjectAscension.pck` together in the same folder.
 If Windows SmartScreen warns you, choose **More info → Run anyway** (the game is not code-signed).
 
+(Versions before 1.9.13 come as two `.7z` files: put both in one folder and open the `.001` file with [7-Zip](https://www.7-zip.org/).)
+
 ## Install on Steam Deck
 
-In Desktop Mode, download both numbered files into one folder, then open `.7z.001` with Ark and extract it.
+In Desktop Mode, download the `.zip` and extract it.
 Add `ProjectAscension.exe` to Steam as a non-Steam game, then choose Proton under Properties → Compatibility.
 
 ## Updating
